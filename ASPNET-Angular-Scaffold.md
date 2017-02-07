@@ -1,4 +1,4 @@
-## Installation
+## Installation & Usage
 
 First, install [Yeoman](http://yeoman.io) and generator-aspnet-angular using [npm](https://www.npmjs.com/) (we assume you have pre-installed [node.js](https://nodejs.org/)).
 
@@ -15,8 +15,6 @@ yo aspnet-angular
 ***
 
 Optionally without the aspnet portions you can scaffold like this. 
-
-## Usage
 
 For step-by-step instructions on using Yeoman and this generator to build a TODO AngularJS application from scratch see [this tutorial.](http://yeoman.io/codelab/)
 
