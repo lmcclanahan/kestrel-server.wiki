@@ -12,16 +12,9 @@ Then generate your new project:
 ```bash
 yo aspnet-angular
 ```
+***
 
-
-# AngularJS generator 
-> Yeoman generator for AngularJS - lets you quickly set up a project with sensible defaults and best practices.
-
-There are many starting points for building a new Angular single page app, in addition to this one. You can find
-other options in this list at 
-[Yeoman.io](http://yeoman.io/generators).
-
-[Roadmap for upcoming plans/features/fixes](https://github.com/yeoman/generator-angular/issues/553)
+Optionally without the aspnet portions you can scaffold like this. 
 
 ## Usage
 
@@ -48,6 +41,18 @@ Run `yo angular`, optionally passing an app name:
 ```
 yo angular [app-name]
 ```
+
+
+
+# AngularJS generator 
+> Yeoman generator for AngularJS - lets you quickly set up a project with sensible defaults and best practices.
+
+There are many starting points for building a new Angular single page app, in addition to this one. You can find
+other options in this list at 
+[Yeoman.io](http://yeoman.io/generators).
+
+[Roadmap for upcoming plans/features/fixes](https://github.com/yeoman/generator-angular/issues/553)
+
 
 Run `grunt` for building and `grunt serve` for preview
 
