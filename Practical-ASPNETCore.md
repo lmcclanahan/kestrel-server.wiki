@@ -1,4 +1,4 @@
-# [Practical ASPNETCore](https://github.com/lmcclanahan/practical-aspnetcore)
+
 All the samples require SDK version ```1.0.0-preview2-1-003177``` (they are pinned down at global.json on every single sample folder). I am aware of the RC3 SDK. I will convert all the project.json to msbuild soon.
 
 Some of the samples you see here involve mixed projects (net451) that will run only in Windows. For many .NET developers, full framework is the reality for forseeable future. We are not going to port multi-year production systems to run on Linux. We want to improve the creaky .NET MVC 2.0 that we have lying around and bring it up to speed to aspnetcore MVC.
