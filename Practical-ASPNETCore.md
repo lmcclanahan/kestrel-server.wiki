@@ -1,3 +1,10 @@
+# 52 samples for aspnetcore fundamentals (updated daily)
+
+## Welcome
+
+The goal of this project is to enable .NET programmers to learn the new ASP.NET Core stack from the ground up directly from code. I will not address ASP.NET Core MVC in this project (at least not yet). 
+
+Every sample is designed specifically to demonstrate a single idea. We will go wide and deep to the nitty gritty of ASP.NET Core stack. Enjoy the ride!
 
 All the samples require SDK version ```1.0.0-preview2-1-003177``` (they are pinned down at global.json on every single sample folder). I am aware of the RC3 SDK. I will convert all the project.json to msbuild soon.
 
